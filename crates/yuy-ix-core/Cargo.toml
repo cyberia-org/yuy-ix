@@ -1,0 +1,8 @@
+[package]
+name = "yuy-ix-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Pure-Rust catalog, watchlist, and Angel Contract logic for @YUY_IX landing page"
+
+[dependencies]

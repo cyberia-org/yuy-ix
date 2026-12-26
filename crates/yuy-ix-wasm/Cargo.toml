@@ -1,0 +1,16 @@
+[package]
+name = "yuy-ix-wasm"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "WebAssembly bindings for the @YUY_IX creator landing page"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+yuy-ix-core = { path = "../yuy-ix-core" }
+wasm-bindgen = "0.2"
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = false
