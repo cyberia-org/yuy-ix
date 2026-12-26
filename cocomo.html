@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COCOMO II.2000 Report — 👼 YUY (@YUY_IX)</title>
+  <style>
+    :root { --bg:#080b18; --card:#11172e; --border:rgba(96,165,250,0.24); --text:#f8fafc; --muted:#b6c3de; --accent:#60a5fa; --halo:#fbbf24; --hi:rgba(96,165,250,0.14); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:1060px; margin:0 auto; padding:2rem 1.25rem 3.5rem; }
+    a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; margin-bottom:1.5rem; font-size:.92rem; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1.25rem; margin-bottom:1.25rem; }
+    h1 { margin:.2rem 0 .5rem; font-size:1.65rem; }
+    h2 { margin:1.6rem 0 .7rem; font-size:1.18rem; color:var(--halo); }
+    p.sub { color:var(--muted); margin:.25rem 0 1rem; }
+    .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    table { width:100%; border-collapse:collapse; font-size:.9rem; }
+    th, td { padding:.55rem .65rem; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:var(--muted); font-weight:600; white-space:nowrap; }
+    .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    tr.highlight { background:var(--hi); }
+    code { background:#18203f; padding:.12rem .35rem; border-radius:4px; font-size:.86em; color:var(--halo); }
+    @media (max-width:520px) { .wrap { padding:1.25rem .85rem 2.5rem; } .card { padding:.9rem; } table { font-size:.82rem; } th, td { padding:.45rem .5rem; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="./index.html">&larr; Back to 👼 YUY</a>
+      <a href="https://github.com/cyberia-org/yuy-ix/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener">View Markdown Report on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h1>COCOMO II.2000 &amp; COCOMO 81 Engineering Report</h1>
+      <p class="sub"><strong>YUY (@YUY_IX)</strong> (<code>cyberia-org/yuy-ix</code>) &middot; Rust + WebAssembly (GitHub Pages) &middot; Exchange rate: <code>85 INR = 1 USD</code></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Executive Metric</th><th class="num">Code &amp; Configs Only</th><th class="num">All Tracked Text</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Codebase Size</strong></td><td class="num"><strong>1,161 SLOC</strong> (10 files)</td><td class="num"><strong>1,200 SLOC</strong> (13 files)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Nominal</strong></td><td class="num">3.46 PM &middot; 5.45 mo &middot; <strong>$39,001</strong> (33,15,069 INR)</td><td class="num">3.59 PM &middot; 5.51 mo &middot; <strong>$40,444</strong> (34,37,734 INR)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Classical Calibrated</strong></td><td class="num">1.59 PM &middot; 4.22 mo &middot; <strong>$17,901</strong> (15,21,582 INR)</td><td class="num">1.64 PM &middot; 4.27 mo &middot; <strong>$18,518</strong> (15,74,026 INR)</td></tr>
+            <tr class="highlight"><td><strong>COCOMO II.2000 &mdash; AI-Tools Calibrated</strong></td><td class="num">0.70 PM &middot; 3.31 mo &middot; <strong>$7,853</strong> (6,67,546 INR)</td><td class="num">0.72 PM &middot; 3.34 mo &middot; <strong>$8,107</strong> (6,89,108 INR)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>1. Source Lines of Code (SLOC) Breakdown</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Component / Language</th><th class="num">Files</th><th class="num">Total</th><th class="num">Blank</th><th class="num">Comments</th><th class="num">SLOC</th></tr></thead>
+        <tbody>
+          <tr><td>Web Frontend (<code>web/</code>)</td><td class="num">3</td><td class="num">874</td><td class="num">106</td><td class="num">0</td><td class="num"><strong>768</strong></td></tr>
+          <tr><td>Rust (<code>crates/*</code>)</td><td class="num">2</td><td class="num">354</td><td class="num">31</td><td class="num">10</td><td class="num"><strong>313</strong></td></tr>
+          <tr><td>Manifests, CI &amp; Scripts</td><td class="num">5</td><td class="num">90</td><td class="num">10</td><td class="num">0</td><td class="num"><strong>80</strong></td></tr>
+          <tr><td>Markdown Docs (<code>README.md</code>)</td><td class="num">1</td><td class="num">27</td><td class="num">7</td><td class="num">0</td><td class="num"><strong>20</strong></td></tr>
+          <tr><td>Other Config (<code>.gitignore</code>, <code>LICENSE</code>)</td><td class="num">2</td><td class="num">23</td><td class="num">4</td><td class="num">0</td><td class="num"><strong>19</strong></td></tr>
+          <tr class="highlight"><td><strong>Code, Configs &amp; Build Subtotal</strong></td><td class="num"><strong>10</strong></td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num"><strong>1,161</strong></td></tr>
+          <tr><td><strong>All Tracked Text Total</strong></td><td class="num"><strong>13</strong></td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num"><strong>1,200</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; Code &amp; Configs (K = 1.161 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+          <tr><td>Basic COCOMO 81 &mdash; Organic</td><td class="num">1.161</td><td class="num">2.81</td><td class="num">426.7</td><td class="num">3.70</td><td class="num">0.76</td><td class="num"><strong>$31,602</strong></td><td class="num"><strong>26,86,175</strong></td></tr>
+          <tr><td>Basic COCOMO 81 &mdash; Semi-Detached</td><td class="num">1.161</td><td class="num">3.55</td><td class="num">539.0</td><td class="num">3.89</td><td class="num">0.91</td><td class="num"><strong>$39,918</strong></td><td class="num"><strong>33,92,991</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Nominal</td><td class="num">1.161</td><td class="num">3.46</td><td class="num">526.6</td><td class="num">5.45</td><td class="num">0.64</td><td class="num"><strong>$39,001</strong></td><td class="num"><strong>33,15,069</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Classical Calibrated</td><td class="num">1.161</td><td class="num">1.59</td><td class="num">241.7</td><td class="num">4.22</td><td class="num">0.38</td><td class="num"><strong>$17,901</strong></td><td class="num"><strong>15,21,582</strong></td></tr>
+          <tr class="highlight"><td>COCOMO II.2000 &mdash; AI-Tools Calibrated</td><td class="num">1.161</td><td class="num">0.70</td><td class="num">106.0</td><td class="num">3.31</td><td class="num">0.21</td><td class="num"><strong>$7,853</strong></td><td class="num"><strong>6,67,546</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; All Tracked Text (K = 1.200 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+          <tr><td>Basic COCOMO 81 &mdash; Organic</td><td class="num">1.200</td><td class="num">2.91</td><td class="num">441.8</td><td class="num">3.75</td><td class="num">0.78</td><td class="num"><strong>$32,718</strong></td><td class="num"><strong>27,80,999</strong></td></tr>
+          <tr><td>Basic COCOMO 81 &mdash; Semi-Detached</td><td class="num">1.200</td><td class="num">3.68</td><td class="num">559.3</td><td class="num">3.94</td><td class="num">0.93</td><td class="num"><strong>$41,422</strong></td><td class="num"><strong>35,20,899</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Nominal</td><td class="num">1.200</td><td class="num">3.59</td><td class="num">546.1</td><td class="num">5.51</td><td class="num">0.65</td><td class="num"><strong>$40,444</strong></td><td class="num"><strong>34,37,734</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Classical Calibrated</td><td class="num">1.200</td><td class="num">1.64</td><td class="num">250.0</td><td class="num">4.27</td><td class="num">0.39</td><td class="num"><strong>$18,518</strong></td><td class="num"><strong>15,74,026</strong></td></tr>
+          <tr class="highlight"><td>COCOMO II.2000 &mdash; AI-Tools Calibrated</td><td class="num">1.200</td><td class="num">0.72</td><td class="num">109.5</td><td class="num">3.34</td><td class="num">0.22</td><td class="num"><strong>$8,107</strong></td><td class="num"><strong>6,89,108</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>4. Methodology &amp; Calibration Equations</h2>
+    <div class="card">
+      <p>Post-Architecture equations (Boehm et al., 2000): <code>E = 2.94 &middot; K^E_exp &middot; EAF</code>, <code>T = 3.67 &middot; E^F</code>, <code>P = E / T</code>, <code>Cost_USD = E &middot; $11,257.20</code>, <code>Cost_INR = Cost_USD &times; 85</code>.</p>
+      <ul>
+        <li><strong>Nominal:</strong> <code>&Sigma;SF = 18.97</code>, <code>E_exp = 1.0997</code>, <code>F = 0.31794</code>, <code>EAF = 1.000000</code></li>
+        <li><strong>Classical Calibrated:</strong> <code>&Sigma;SF = 11.56</code>, <code>E_exp = 1.0256</code>, <code>F = 0.30312</code>, <code>EAF = 0.464095</code></li>
+        <li><strong>AI-Tools Calibrated:</strong> <code>&Sigma;SF = 5.22</code>, <code>E_exp = 0.9622</code>, <code>F = 0.29044</code>, <code>EAF = 0.205543</code> (<code>TOOL = Very High</code>)</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

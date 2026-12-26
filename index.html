@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>👼 YUY (@YUY_IX) — Part-Time Angel for Hire</title>
+  <meta name="description" content="I'm Yuy, part-time angel for hire and full-time professional victim! — Official Rust + WASM creator landing page for @YUY_IX." />
+  <meta property="og:title" content="👼 YUY (@YUY_IX)" />
+  <meta property="og:description" content="Part-time angel for hire, baking streams, indie co-op chaos, and Yupils community hangouts." />
+  <meta property="og:image" content="assets/avatar.jpg" />
+  <link rel="icon" href="assets/avatar.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="sparkle" aria-hidden="true">👼</span>
+        <span>YUY</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#featured">Featured</a>
+        <a href="#contracts">Angel Contracts</a>
+        <a href="#socials">Socials</a>
+      </nav>
+      <span id="wasm-badge" class="wasm-badge" title="Runtime engine status">Loading WASM…</span>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="avatar-ring">
+        <img src="assets/avatar.jpg" alt="YUY (@YUY_IX) channel avatar" width="160" height="160" />
+      </div>
+      <div class="hero-copy">
+        <span class="handle-pill">@YUY_IX · Part-Time Angel for Hire</span>
+        <h1 id="hero-title">I'm Yuy, part-time angel for hire and full-time professional victim!</h1>
+        <p class="hero-sub">
+          Independent EN/CN VTuber hanging out with the <strong>Yupils</strong> — from
+          <strong>One More Lawn</strong> &amp; <strong>Failrooms</strong> co-op chaos to festive
+          <strong>peppermint brownie baking</strong> and late-night yap marathons.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://youtube.com/@yuy_ix" target="_blank" rel="noopener noreferrer">
+            ▶ Watch on YouTube
+          </a>
+          <a class="btn btn-secondary" href="https://www.twitch.tv/yuy_ix" target="_blank" rel="noopener noreferrer">
+            📺 Live on Twitch
+          </a>
+          <a class="btn btn-ghost" href="https://discord.gg/YUY" target="_blank" rel="noopener noreferrer">
+            💬 Join Yupils Discord
+          </a>
+        </div>
+        <ul class="topic-pills" aria-label="Channel highlights">
+          <li>👼 Part-Time Angel</li>
+          <li>🍪 Baking &amp; Yap Streams</li>
+          <li>🎮 Indie &amp; Co-op Chaos</li>
+          <li>🐟 Yupils Community</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="featured" class="section" aria-labelledby="featured-title">
+      <div class="section-head">
+        <div>
+          <h2 id="featured-title">Featured Streams, Baking &amp; Shorts</h2>
+          <p class="section-sub">Filter VODs and clips powered by Rust + WebAssembly.</p>
+        </div>
+        <div class="watchlist-bar" aria-live="polite">
+          <span>Watchlist: <strong id="watchlist-count">0</strong> VODs (<strong id="watchlist-mins">0</strong> mins)</span>
+          <button id="clear-watchlist" class="btn-mini" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div id="tabs" class="tabs" role="tablist" aria-label="Video categories"></div>
+        <label class="search-wrap" for="search">
+          <span class="sr-only">Search videos</span>
+          <input id="search" type="search" placeholder="Search brownies, lawn, sunfish…" autocomplete="off" />
+        </label>
+      </div>
+
+      <div id="video-grid" class="video-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="contracts" class="section quest-section" aria-labelledby="contract-title">
+      <div class="quest-card">
+        <div>
+          <span class="quest-kicker">Angel-for-Hire Dispatch</span>
+          <h2 id="contract-title">Today's Yupils Contract</h2>
+          <p id="contract-text" class="quest-text">Loading contract…</p>
+        </div>
+        <button id="roll-contract" class="btn btn-primary" type="button">Roll Angel Contract 👼</button>
+      </div>
+    </section>
+
+    <section id="socials" class="section" aria-labelledby="socials-title">
+      <h2 id="socials-title">Yupils Social Orbit</h2>
+      <p class="section-sub">Catch live Twitch streams, YouTube VODs, updates, and official links.</p>
+      <div class="social-grid">
+        <a class="social-card" href="https://youtube.com/@yuy_ix" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">▶</span>
+          <div>
+            <strong>YouTube</strong>
+            <span>@YUY_IX · VODs &amp; Shorts</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.twitch.tv/yuy_ix" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">📺</span>
+          <div>
+            <strong>Twitch</strong>
+            <span>twitch.tv/yuy_ix · Live Streams</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://x.com/YUY_IX" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">𝕏</span>
+          <div>
+            <strong>Twitter / X</strong>
+            <span>@YUY_IX · Clips &amp; Updates</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://discord.gg/YUY" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">💬</span>
+          <div>
+            <strong>Discord</strong>
+            <span>discord.gg/YUY · Yupils</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.yuyix.com/" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">🌐</span>
+          <div>
+            <strong>Official Website</strong>
+            <span>yuyix.com · Portfolio &amp; Info</span>
+          </div>
+        </a>
+        <a class="social-card" href="mailto:hello@yuyix.com">
+          <span class="social-icon" aria-hidden="true">📨</span>
+          <div>
+            <strong>Business Inquiries</strong>
+            <span>hello@yuyix.com</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Community landing page for <a href="https://youtube.com/@yuy_ix" target="_blank" rel="noopener noreferrer">@YUY_IX</a> · Built with Rust + WebAssembly by <a href="https://github.com/cyberia-org" target="_blank" rel="noopener noreferrer">cyberia-org</a>.</p>
+      <p>📊 <a href="./cocomo.html">COCOMO II.2000 Web Report</a> · <a href="https://github.com/cyberia-org/yuy-ix/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener noreferrer">Markdown Report</a> · <a href="https://github.com/cyberia-org/yuy-ix" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
